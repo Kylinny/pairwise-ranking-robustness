@@ -1,0 +1,22 @@
+{
+  "status": "completed_first_pass",
+  "dataset": "synthetic_bt_30",
+  "runs": 5,
+  "budgets": [
+    0.01,
+    0.02,
+    0.05,
+    0.1
+  ],
+  "budget_mode": "total_rows",
+  "methods": [
+    "Random",
+    "Greedy",
+    "RSA",
+    "ASSA"
+  ],
+  "output_tag": "synthetic_bt_30",
+  "target_id": "18",
+  "target_rank": 16,
+  "eligible_target_losses": 147
+}

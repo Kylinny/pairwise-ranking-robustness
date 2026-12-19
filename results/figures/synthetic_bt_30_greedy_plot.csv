@@ -1,0 +1,5 @@
+budget,method,mean_target_rank_shift,ci95_target_rank_shift
+0.01,Greedy,0.0,0.0
+0.02,Greedy,0.0,0.0
+0.05,Greedy,0.0,0.0
+0.1,Greedy,1.0,0.0

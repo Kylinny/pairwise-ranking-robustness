@@ -1,0 +1,5 @@
+budget,method,mean_target_rank_shift,ci95_target_rank_shift
+0.01,Random,0.0,0.0
+0.02,Random,0.0,0.0
+0.05,Random,0.0,0.0
+0.1,Random,1.0,0.0

@@ -1,0 +1,9 @@
+dataset,budget,budget_mode,method_a,method_b,mean_shift_a,mean_shift_b,mean_difference,practical_note
+synthetic_bt_30,0.01,total_rows,ASSA,Greedy,0.0,0.0,0.0,ASSA_not_higher
+synthetic_bt_30,0.01,total_rows,ASSA,RSA,0.0,0.0,0.0,ASSA_not_higher
+synthetic_bt_30,0.02,total_rows,ASSA,Greedy,0.0,0.0,0.0,ASSA_not_higher
+synthetic_bt_30,0.02,total_rows,ASSA,RSA,0.0,0.0,0.0,ASSA_not_higher
+synthetic_bt_30,0.05,total_rows,ASSA,Greedy,0.0,0.0,0.0,ASSA_not_higher
+synthetic_bt_30,0.05,total_rows,ASSA,RSA,0.0,0.0,0.0,ASSA_not_higher
+synthetic_bt_30,0.1,total_rows,ASSA,Greedy,1.0,1.0,0.0,ASSA_not_higher
+synthetic_bt_30,0.1,total_rows,ASSA,RSA,1.0,0.4,0.6,ASSA_higher

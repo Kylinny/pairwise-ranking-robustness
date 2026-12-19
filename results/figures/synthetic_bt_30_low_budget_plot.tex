@@ -1,0 +1,28 @@
+\begin{figure}[t]
+\caption{Low-budget response on the selected dataset. The plotted value is mean target-rank shift over repeated runs.}
+\label{fig:low_budget}
+\centering
+\small
+\begin{tikzpicture}
+\begin{axis}[
+    width=\columnwidth,
+    height=0.6\columnwidth,
+    xlabel={Budget (\% of total pairwise rows)},
+    ylabel={Mean target-rank shift},
+    xmin=0.008, xmax=0.102,
+    ymin=0, ymax=16,
+    xtick={0.01,0.02,0.05,0.1},
+    xticklabels={0.01,0.02,0.05,0.10},
+    ymajorgrids=true,
+    grid style={dashed,gray!30},
+    legend style={draw=none, at={(0.03,0.97)}, anchor=north west, fill=none},
+]
+\addplot+[mark=o, thick, color=black] table[x=budget,y=mean_target_rank_shift,col sep=comma] {results/figures/synthetic_bt_30_random_plot.csv};
+\addlegendentry{Random}
+\addplot+[mark=square, thick, color=blue!70!black] table[x=budget,y=mean_target_rank_shift,col sep=comma] {results/figures/synthetic_bt_30_greedy_plot.csv};
+\addlegendentry{Greedy}
+\addplot+[mark=triangle, thick, color=red!70!black] table[x=budget,y=mean_target_rank_shift,col sep=comma] {results/figures/synthetic_bt_30_assa_plot.csv};
+\addlegendentry{ASSA}
+\end{axis}
+\end{tikzpicture}
+\end{figure}

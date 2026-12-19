@@ -1,0 +1,5 @@
+budget,method,mean_target_rank_shift,ci95_target_rank_shift
+0.01,ASSA,0.0,0.0
+0.02,ASSA,0.0,0.0
+0.05,ASSA,0.0,0.0
+0.1,ASSA,1.0,0.0

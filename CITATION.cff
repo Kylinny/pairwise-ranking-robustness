@@ -6,3 +6,4 @@ authors:
     given-names: "Junyi"
 year: 2026
 license: MIT
+repository-code: "https://github.com/Kylinny/pairwise-ranking-robustness"
