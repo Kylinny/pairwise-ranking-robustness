@@ -1,0 +1,24 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+
+# OS and editor files
+.DS_Store
+.vscode/
+.idea/
+
+# Generated experiment outputs; tracked demonstration outputs are explicitly added.
+results/low_budget/*/
+!results/low_budget/synthetic_bt_30/
+!results/low_budget/synthetic_bt_30/**
+
+# Publication and submission artifacts
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.pdf
+*.zip

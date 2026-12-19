@@ -1,0 +1,2 @@
+dataset_id,source_type,format,rows,voters,candidates,notes
+synthetic_bt_30,synthetic,pairwise,4800,40,30,Synthetic Bradley-Terry style pairwise data

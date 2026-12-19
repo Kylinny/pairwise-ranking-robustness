@@ -1,0 +1,8 @@
+{
+  "dataset_id": "synthetic_bt_30",
+  "candidate_count": 30,
+  "voter_count": 40,
+  "comparisons_per_voter": 120,
+  "seed": 17,
+  "rows": 4800
+}
